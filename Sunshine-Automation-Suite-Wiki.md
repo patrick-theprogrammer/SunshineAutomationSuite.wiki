@@ -102,3 +102,6 @@ stream_polling_interval: 2,
 # The location where Sunshine is installed- needs to be correct for a successful install of this app, since we need to tell Sunshine config to call this app on stream start and quit.
 sunshine_config_path: "$env:ProgramFiles\\Sunshine\\config\\sunshine.conf"
 ```
+
+# See Also
+* Sunshine Automation Suite is built on my own <a href="https://github.com/patrick-theprogrammer/WindowsDisplayManager">WindowsDisplayManager</a> PowerShell module. For very advanced usage, you can simply install that module and write your own powershell scripts with it.
