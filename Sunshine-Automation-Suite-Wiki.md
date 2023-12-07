@@ -1,13 +1,15 @@
-# **Work in Progress**
-**This is a brand new app in an alpha state, and documentation / initial release aren't complete yet. If you have stumbled upon this, you probably want to hold off on trying to install it until this banner is removed.**
+> [!IMPORTANT]  
+> **Work in Progress**
+> This is a brand new app in an alpha state, and documentation / initial release aren't complete yet. If you have stumbled upon this, you probably want to hold off on trying to install it until this banner is removed.**
 
 # Installation
 ## Manual Installation
 1. Download the latest release here and place it in a directory of your choice.
 2. Run `Install.bat` in the home directory of the release simply by double clicking on it or any other means of choice.
 3. Run `RefreshMonitorSettings.bat` in the settings directory of the release and then modify `settings.json` in the same directory as needed.
-## Recommended Additional Setup
-It's highly recommended to create an app called 'Desktop Fallback' in the Sunshine Web UI which is default except doesn't use global prep commands. This way if your computer crashes or otherwise is cold booted first thing before the stream, you will still have a fallback option which will allow you to access your PC to sign in so this script can start to work.
+> [!TIP]
+> It's highly recommended to create an app called something like `Desktop Fallback` in the Sunshine Web UI which is default except doesn't use global prep commands. 
+> This way if your computer crashes or otherwise is cold booted first thing before the stream, you will still have a fallback option which will allow you to access your PC to sign in so this script can start to work.
 
 # Features
 Sunshine Automation Suite has the ability to set any of the below based on configuration of your choice while you are streaming a game from your Windows PC using Sunshine:
