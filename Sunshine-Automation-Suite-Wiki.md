@@ -1,6 +1,6 @@
 > [!IMPORTANT]  
 > **Work in Progress**
-> This is a brand new app in an alpha state, and documentation / initial release aren't complete yet. If you have stumbled upon this, you probably want to hold off on trying to install it until this banner is removed.**
+> This is a brand new app in an alpha state, and documentation / initial release aren't complete yet. If you have stumbled upon this, you probably want to hold off on trying to install it until this banner is removed.
 
 # Installation
 ## Manual Installation
