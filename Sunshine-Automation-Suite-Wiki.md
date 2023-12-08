@@ -30,6 +30,7 @@ Sunshine Automation Suite has the ability to set any of the below based on confi
 * In the Sunshine Web UI, make sure you leave `Audio/Video > Output Name` blank (like it is by default after Sunshine install), otherwise it could cause breaking behavior with this script.
 
 # Troubleshooting
+* If you are having issues with Sunshine initializing a stream improperly since display updates are still in progress (eg it loads frozen and need to be quit/resumed), or feel that it is taking too long for Sunshine streams to start, see the `stream_start_delay` setting in the application configuration section.
 * The script will stop working if you move the folder where it is installed, simply reinstall it to resolve that issue.
 * Due to Windows API restrictions, this script does not work on cold reboots (hard crashes or shutdowns of your computer).
   * If you are cold booting before game streaming stream, see recommended additional installation instructions for a workaround.
@@ -92,7 +93,7 @@ There are some advanced application configuration settings under `app/config.jso
 log_level: "Info"
 # Delay (in seconds) after script completes to allow sunshine to start the stream
 # Higher values ensure that automations are complete by the time the stream starts (eg giving a monitor time to wake up)
-# Lower values mean for shorter loading screens when starting a streaming session, but might lead to freezes if settings are mid change while Sunshine initializes the stream (exiting and resuming the stream will resolve such a freeze)
+# Lower values mean for shorter loading screens when starting a streaming session, but might lead to freezes if settings are mid change while Sunshine initializes the stream
 stream_start_delay: 8,
 # Delay (in seconds) after sunshine is no longer streaming for the script to cancel itself and revert any streaming automations
 # Context: Quitting a session in moonlight also reverts any streaming automations- this mechanism handles sessions which end unexpectedly (eg internet outage)
