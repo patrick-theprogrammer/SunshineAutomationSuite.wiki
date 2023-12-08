@@ -92,7 +92,7 @@ There are some advanced application configuration settings under `app/config.jso
 log_level: "Info"
 # Delay (in seconds) after script completes to allow sunshine to start the stream
 # Higher values ensure that automations are complete by the time the stream starts (eg giving a monitor time to wake up)
-# Lower values mean for shorter loading screens when starting a streaming session
+# Lower values mean for shorter loading screens when starting a streaming session, but might lead to freezes if settings are mid change while Sunshine initializes the stream (exiting and resuming the stream will resolve such a freeze)
 stream_start_delay: 8,
 # Delay (in seconds) after sunshine is no longer streaming for the script to cancel itself and revert any streaming automations
 # Context: Quitting a session in moonlight also reverts any streaming automations- this mechanism handles sessions which end unexpectedly (eg internet outage)
