@@ -61,7 +61,6 @@ resolution_while_streaming: "NO_CHANGE"
 hdr_while_streaming: "NO_CHANGE"
 # Boolean option for whether a monitor should be set as the primary display while streaming a game via Sunshine. Note only one monitor may have this set to true. 
 # If this option is not specified, primary display settings for the monitor will never be changed. 
-# When using "resolution_while_streaming" value of "DISABLE_MONITOR", this must be present and set to false.
 primary_while_streaming: false
 ```
 
