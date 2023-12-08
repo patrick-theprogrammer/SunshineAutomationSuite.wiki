@@ -93,10 +93,10 @@ log_level: "Info"
 # Delay (in seconds) after script completes to allow sunshine to start the stream
 # Higher values ensure that automations are complete by the time the stream starts (eg giving a monitor time to wake up)
 # Lower values mean for shorter loading screens when starting a streaming session
-stream_start_delay: 3,
+stream_start_delay: 8,
 # Delay (in seconds) after sunshine is no longer streaming for the script to cancel itself and revert any streaming automations
 # Context: Quitting a session in moonlight also reverts any streaming automations- this mechanism handles sessions which end unexpectedly (eg internet outage)
-stream_end_grace_period: 60,
+stream_end_grace_period: 300,
 # How often (in seconds) to check if Sunshine is still streaming when waiting for the stream to end.
 stream_polling_interval: 2,
 # The location where Sunshine is installed- needs to be correct for a successful install of this app, since we need to tell Sunshine config to call this app on stream start and quit.
