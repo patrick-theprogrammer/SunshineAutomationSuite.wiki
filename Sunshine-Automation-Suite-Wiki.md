@@ -33,8 +33,9 @@ Sunshine Automation Suite has the ability to set any of the below based on confi
 * The script will stop working if you move the folder where it is installed, simply reinstall it to resolve that issue.
 * Due to Windows API restrictions, this script does not work on cold reboots (hard crashes or shutdowns of your computer).
   * If you are cold booting before game streaming stream, see recommended additional installation instructions for a workaround.
-* Plugging in and unplugging monitors in rare situations may change monitor output identifying information. That may in turn cause this app to stop functioning properly. To fix this, simply run `RefreshMonitorSettings.bat` in the settings directory where you installed Sunshine Automation Suite (`C:\Program Files\SunshineAutomationSuite` by default) and then update `settings.json` as desired.
-* This app does not technically support running multiple game streams at once via Sunshine- the first stream to start and the last stream to end will be honored essentially
+* Plugging in and unplugging monitors in rare situations may change monitor output identifying information. That may in turn cause this app to stop functioning properly.
+  * To fix this, simply run `RefreshMonitorSettings.bat` in the settings directory where you installed Sunshine Automation Suite (`C:\Program Files\SunshineAutomationSuite` by default) and then update `settings.json` as desired.
+* This app does not technically support running multiple game streams at once via Sunshine- the first stream to start and the last stream to end will be honored essentially.
 * There is a known issue where monitor locations relative to one another in a multi monitor setup may not be reverted correctly after a game stream ends (they may end up in a for example a horizontal row). This is also a limitation I observed in other display settings tools out there such as NirSoft's super useful [MultiMonitorTool](https://www.nirsoft.net/utils/multi_monitor_tool.html), so I assume is a limitation within the Windows display settings APIs themselves.
 
 # Settings:
